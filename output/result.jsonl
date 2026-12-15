@@ -51,7 +51,6 @@
 {"id":"122817.js","paths":["../discord_common/js/shared/shared-constants/SKUFlags.tsx"]}
 {"id":"122906.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"122998.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
-{"id":"123363.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
 {"id":"123775.js","paths":["assets/images/platforms/img_account_sync_steam_light.png","discord_app/src/main/res/drawable-mdpi/images_platforms_img_account_sync_steam_light.png"]}
 {"id":"124232.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"124509.js","paths":["discord_app/src/main/res/raw/images_platforms_img_account_sync_letterboxd_dark.svg"]}
@@ -93,6 +92,11 @@
 {"id":"138399.js","paths":["discord_app/actions/MessageActionCreators.tsx"]}
 {"id":"138399.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
 {"id":"138399.js","paths":["../discord_common/js/shared/shared-constants/MessageReferenceTypes.tsx"]}
+{"id":"138958.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
+{"id":"138958.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
+{"id":"138958.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
+{"id":"138958.js","paths":["../discord_common/js/shared/shared-constants/RewardProgram.tsx"]}
+{"id":"138958.js","paths":["../discord_common/js/shared/shared-constants/StatusDisplayTypes.tsx"]}
 {"id":"139286.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"139673.js","paths":["assets/images/platforms/img_account_sync_ebay_light_and_dark.png","discord_app/src/main/res/drawable-mdpi/images_platforms_img_account_sync_ebay_light_and_dark.png"]}
 {"id":"140073.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
@@ -122,6 +126,8 @@
 {"id":"15000.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"150061.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"151199.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
+{"id":"152678.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
+{"id":"152678.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"152962.js","paths":["assets/images/platforms/img_roblox_dark.svg","assets/images/platforms/img_roblox_white.svg","discord_app/src/main/res/raw/images_platforms_img_roblox_dark.svg","discord_app/src/main/res/raw/images_platforms_img_roblox_white.svg"]}
 {"id":"152962.js","paths":["assets/images/platforms/img_roblox_dark.svg","assets/images/platforms/img_roblox_white.svg","discord_app/src/main/res/raw/images_platforms_img_roblox_dark.svg","discord_app/src/main/res/raw/images_platforms_img_roblox_white.svg"]}
 {"id":"154672.js","paths":["discord_app/actions/HubActionCreators.tsx"]}
@@ -132,6 +138,7 @@
 {"id":"157695.js","paths":["../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx"]}
 {"id":"158375.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"159001.js","paths":["discord_app/modules/guild_identity/GuildIdentityActionCreators.tsx"]}
+{"id":"15990.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"160517.js","paths":["../discord_common/js/shared/shared-constants/CollectiblesMarketingPlatform.tsx"]}
 {"id":"160517.js","paths":["../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx"]}
 {"id":"160808.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
@@ -224,11 +231,6 @@
 {"id":"217366.js","paths":["discord_app/modules/guild_tag/GuildTagActionCreators.tsx"]}
 {"id":"217366.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"21754.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
-{"id":"218143.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
-{"id":"218143.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
-{"id":"218143.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
-{"id":"218143.js","paths":["../discord_common/js/shared/shared-constants/RewardProgram.tsx"]}
-{"id":"218143.js","paths":["../discord_common/js/shared/shared-constants/StatusDisplayTypes.tsx"]}
 {"id":"218595.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"218738.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"22063.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
@@ -349,8 +351,6 @@
 {"id":"254485.js","paths":["assets/images/platforms/img_account_sync_xbox_white.png","discord_app/src/main/res/drawable-mdpi/images_platforms_img_account_sync_xbox_white.png"]}
 {"id":"254526.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
 {"id":"254592.js","paths":["assets/images/platforms/img_account_sync_battlenet_white.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_battlenet_white.svg"]}
-{"id":"255397.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
-{"id":"255397.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"256311.js","paths":["discord_app/actions/ChangeLogActionCreators.tsx"]}
 {"id":"256787.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
 {"id":"256787.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
@@ -377,8 +377,6 @@
 {"id":"26741.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"267499.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"267548.js","paths":["../discord_common/js/shared/shared-constants/QuestSharePolicy.tsx"]}
-{"id":"268260.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
-{"id":"268260.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"26909.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"269882.js","paths":["../discord_common/js/shared/shared-constants/ProfileFrameLayerOrder.tsx"]}
 {"id":"271072.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
@@ -388,6 +386,7 @@
 {"id":"276530.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"278100.js","paths":["../discord_common/js/shared/utils/ClientModDetectionUtils.tsx"]}
 {"id":"278922.js","paths":["assets/images/platforms/img_account_sync_xbox_white.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_xbox_white.svg"]}
+{"id":"279293.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"279697.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"280513.js","paths":["../discord_common/js/shared/shared-constants/GuildProfileVisibility.tsx"]}
 {"id":"281405.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
@@ -449,6 +448,7 @@
 {"id":"31541.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"315538.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
 {"id":"316108.js","paths":["../discord_common/js/shared/shared-constants/CollectibleSearchItemType.tsx"]}
+{"id":"316747.js","paths":["discord_app/actions/AnalyticsTrackingActionCreators.tsx"]}
 {"id":"317097.js","paths":["../discord_common/js/shared/utils/ColorUtils.tsx"]}
 {"id":"317910.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"318744.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
@@ -480,17 +480,15 @@
 {"id":"333748.js","paths":["../discord_common/js/shared/shared-constants/ConsoleOAuthApplications.tsx"]}
 {"id":"334279.js","paths":["../discord_common/js/shared/shared-constants/FractionalPremiumSKUs.tsx"]}
 {"id":"334604.js","paths":["discord_app/lib/spellcheck/LanguageDetector.tsx"]}
+{"id":"336032.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
+{"id":"336032.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
+{"id":"336032.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
+{"id":"336032.js","paths":["../discord_common/js/shared/shared-constants/MessageReferenceTypes.tsx"]}
+{"id":"336032.js","paths":["../discord_common/js/shared/shared-constants/ProfileFrameLayerOrder.tsx"]}
+{"id":"336032.js","paths":["../discord_common/js/shared/shared-constants/SnowflakeSelectDefaultValueTypes.tsx"]}
 {"id":"336934.js","paths":["../discord_common/js/shared/shared-constants/PremiumGuildOverrides.tsx"]}
 {"id":"337095.js","paths":["discord_app/modules/creator_monetization_eligibility/CreatorMonetizationEligibilityActionCreators.tsx"]}
 {"id":"338576.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
-{"id":"338965.js","paths":["discord_app/actions/CategoryCollapseActionCreators.tsx"]}
-{"id":"338965.js","paths":["discord_app/modules/guild_boosting/GuildBoostingProgressBarActionCreators.tsx"]}
-{"id":"338965.js","paths":["discord_app/modules/guild_tag/GuildTagActionCreators.tsx"]}
-{"id":"338965.js","paths":["discord_app/modules/recent_channels/RecentChannelsActionCreators.tsx"]}
-{"id":"338965.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
-{"id":"338965.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
-{"id":"338965.js","paths":["../discord_common/js/shared/shared-constants/SnowflakeSelectDefaultValueTypes.tsx"]}
-{"id":"338965.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"339048.js","paths":["discord_app/actions/EntitlementActionCreators.tsx"]}
 {"id":"340344.js","paths":["discord_app/modules/experiments/apex/DebugExperiment.tsx"]}
 {"id":"340571.js","paths":["assets/images/platforms/img_account_sync_facebook_light_and_dark.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_facebook_light_and_dark.svg"]}
@@ -621,9 +619,6 @@
 {"id":"38145.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"381941.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"381941.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
-{"id":"38310.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
-{"id":"38310.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
-{"id":"38310.js","paths":["../discord_common/js/shared/shared-constants/RewardProgram.tsx"]}
 {"id":"383233.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"384048.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"384048.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
@@ -664,6 +659,9 @@
 {"id":"393870.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"393903.js","paths":["assets/images/platforms/img_account_sync_tiktok_dark.png","discord_app/src/main/res/drawable-mdpi/images_platforms_img_account_sync_tiktok_dark.png"]}
 {"id":"394727.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
+{"id":"395742.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
+{"id":"395742.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
+{"id":"395742.js","paths":["../discord_common/js/shared/shared-constants/RewardProgram.tsx"]}
 {"id":"396574.js","paths":["../discord_common/js/shared/utils/BrowserConstants.tsx"]}
 {"id":"396696.js","paths":["discord_app/modules/content_inventory/ContentInventoryActionCreators.tsx"]}
 {"id":"39806.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
@@ -712,6 +710,7 @@
 {"id":"413599.js","paths":["discord_app/modules/user_settings/ThemeActionCreators.tsx"]}
 {"id":"414525.js","paths":["discord_common/js/packages/protos/discord_protos/premium_marketing/v1/gradient.tsx"]}
 {"id":"414798.js","paths":["discord_app/actions/TypingActionCreators.tsx"]}
+{"id":"415132.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"415173.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"415662.js","paths":["assets/images/platforms/img_account_sync_crunchyroll_light_and_dark.svg","assets/images/platforms/img_account_sync_crunchyroll_white.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_crunchyroll_light_and_dark.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_crunchyroll_white.svg"]}
 {"id":"415662.js","paths":["assets/images/platforms/img_account_sync_crunchyroll_light_and_dark.svg","assets/images/platforms/img_account_sync_crunchyroll_white.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_crunchyroll_light_and_dark.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_crunchyroll_white.svg"]}
@@ -787,6 +786,8 @@
 {"id":"452411.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"452411.js","paths":["../discord_common/js/shared/shared-constants/CollectiblesMarketingPlatform.tsx"]}
 {"id":"452411.js","paths":["../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx"]}
+{"id":"452420.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
+{"id":"452420.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"453244.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"453360.js","paths":["discord_common/js/packages/protos/discord_protos/premium_marketing/v1/theme_aware_asset.tsx"]}
 {"id":"45364.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
@@ -795,13 +796,11 @@
 {"id":"455070.js","paths":["assets/images/connections-profile-steam-dota2.png","discord_app/src/main/res/drawable-mdpi/images_connectionsprofilesteamdota2.png"]}
 {"id":"456941.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"45787.js","paths":["discord_app/modules/premium/gifting/PremiumGiftingIntentActionCreators.tsx"]}
-{"id":"458976.js","paths":["discord_app/actions/AnalyticsTrackingActionCreators.tsx"]}
 {"id":"458977.js","paths":["discord_app/modules/clips/DistributedClipsExperiment.tsx"]}
 {"id":"459357.js","paths":["discord_app/modules/billing/experiments/GiftCardsExperiment.tsx"]}
 {"id":"459624.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"460760.js","paths":["discord_app/modules/global_discovery_servers/GuildDiscoveryCategoryActionCreators.tsx"]}
 {"id":"460760.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
-{"id":"463465.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"464035.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"464319.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"46477.js","paths":["../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx"]}
@@ -988,7 +987,6 @@
 {"id":"547515.js","paths":["../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx"]}
 {"id":"548288.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"548750.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
-{"id":"549695.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"55010.js","paths":["../discord_common/js/shared/shared-constants/Notifications.tsx"]}
 {"id":"550732.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"551851.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
@@ -1007,6 +1005,7 @@
 {"id":"554146.js","paths":["../discord_common/js/shared/shared-constants/SearchAppsRequestSource.tsx"]}
 {"id":"554375.js","paths":["discord_app/actions/EmojiActionCreators.tsx"]}
 {"id":"555069.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
+{"id":"555291.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"555337.js","paths":["discord_app/actions/native/GuildActionCreators.tsx"]}
 {"id":"555337.js","paths":["discord_app/modules/guild_profile/GuildProfileActionCreators.tsx"]}
 {"id":"555337.js","paths":["discord_app/modules/guild_settings/GuildSettingsActionCreators.tsx"]}
@@ -1027,6 +1026,7 @@
 {"id":"561965.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"562771.js","paths":["assets/images/platforms/img_account_sync_youtube_white.png","discord_app/src/main/res/drawable-mdpi/images_platforms_img_account_sync_youtube_white.png"]}
 {"id":"564068.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
+{"id":"565586.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
 {"id":"566282.js","paths":["discord_app/src/main/res/raw/images_platforms_img_meta_quest.svg"]}
 {"id":"566903.js","paths":["../discord_common/js/shared/shared-constants/StatusDisplayTypes.tsx"]}
 {"id":"567721.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
@@ -1125,7 +1125,6 @@
 {"id":"596979.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"597798.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
 {"id":"597886.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
-{"id":"598002.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"598666.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"599026.js","paths":["../discord_common/js/shared/shared-constants/StatusDisplayTypes.tsx"]}
 {"id":"599062.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
@@ -1150,6 +1149,7 @@
 {"id":"609709.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"610056.js","paths":["../discord_common/js/shared/shared-constants/ApplicationIntegrationType.tsx"]}
 {"id":"610056.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
+{"id":"610111.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"610709.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"611293.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"612200.js","paths":["discord_app/modules/age_gate/AgeGateModalActionCreators.tsx"]}
@@ -1182,7 +1182,6 @@
 {"id":"627363.js","paths":["discord_app/modules/creator_monetization_eligibility/CreatorMonetizationEligibilityActionCreators.tsx"]}
 {"id":"627648.js","paths":["assets/images/platforms/img_account_sync_tiktok_dark.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_tiktok_dark.svg"]}
 {"id":"627794.js","paths":["../discord_common/js/shared/shared-constants/AutomodActionType.tsx"]}
-{"id":"627894.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"628049.js","paths":["../discord_common/js/shared/shared-constants/GameServerProviderType.tsx"]}
 {"id":"628983.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
 {"id":"630248.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
@@ -1357,6 +1356,7 @@
 {"id":"696292.js","paths":["../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx"]}
 {"id":"696451.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"697794.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
+{"id":"700046.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"700210.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"700331.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"700518.js","paths":["assets/images/platforms/img_account_sync_crunchyroll_light_and_dark.svg","assets/images/platforms/img_account_sync_crunchyroll_white.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_crunchyroll_light_and_dark.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_crunchyroll_white.svg"]}
@@ -1442,6 +1442,8 @@
 {"id":"730733.js","paths":["assets/images/platforms/img_amazon_music.svg","discord_app/src/main/res/raw/images_platforms_img_amazon_music.svg"]}
 {"id":"731355.js","paths":["../discord_common/js/shared/shared-constants/QuestType.tsx"]}
 {"id":"731556.js","paths":["discord_app/src/main/res/raw/images_platforms_img_meta_quest_light.svg"]}
+{"id":"731640.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
+{"id":"731640.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"731738.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"731738.js","paths":["../discord_common/js/shared/shared-constants/CollectiblesMarketingPlatform.tsx"]}
 {"id":"731738.js","paths":["../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx"]}
@@ -1511,6 +1513,7 @@
 {"id":"77468.js","paths":["discord_app/actions/ConnectedAccountsActionCreators.tsx"]}
 {"id":"77468.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"775602.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
+{"id":"776931.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"777480.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"777671.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"777671.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
@@ -1609,7 +1612,6 @@
 {"id":"811024.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"811611.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"811611.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
-{"id":"811941.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"811996.js","paths":["../discord_common/js/shared/shared-constants/StorefrontPlatform.tsx"]}
 {"id":"812672.js","paths":["../discord_common/js/shared/shared-constants/DefaultProfileFrameDimensions.tsx"]}
 {"id":"812771.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
@@ -1741,7 +1743,6 @@
 {"id":"876230.js","paths":[".../discord_common/js/packages/video-player/DiscordVideoPlayerTypes.tsx"]}
 {"id":"876717.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"877790.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
-{"id":"880449.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"881489.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"883885.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"885293.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
@@ -1749,6 +1750,14 @@
 {"id":"885988.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"886705.js","paths":["discord_app/modules/noise_cancellation/WindowsEffectsExperiment.tsx"]}
 {"id":"887287.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
+{"id":"888263.js","paths":["discord_app/actions/CategoryCollapseActionCreators.tsx"]}
+{"id":"888263.js","paths":["discord_app/modules/guild_boosting/GuildBoostingProgressBarActionCreators.tsx"]}
+{"id":"888263.js","paths":["discord_app/modules/guild_tag/GuildTagActionCreators.tsx"]}
+{"id":"888263.js","paths":["discord_app/modules/recent_channels/RecentChannelsActionCreators.tsx"]}
+{"id":"888263.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
+{"id":"888263.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
+{"id":"888263.js","paths":["../discord_common/js/shared/shared-constants/SnowflakeSelectDefaultValueTypes.tsx"]}
+{"id":"888263.js","paths":["../discord_common/js/shared/shared-constants/WishlistVisibility.tsx"]}
 {"id":"888762.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"889426.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
 {"id":"889979.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
@@ -1764,7 +1773,6 @@
 {"id":"894768.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
 {"id":"896455.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"896560.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
-{"id":"897411.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"897513.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"898472.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
 {"id":"898472.js","paths":["../discord_common/js/shared/shared-constants/AutomodActionType.tsx"]}
@@ -1850,6 +1858,7 @@
 {"id":"927659.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"928.js","paths":["assets/_discord_common/js/shared/images/flags/ko.png","discord_app/src/main/res/drawable-mdpi/_discord_common_js_shared_images_flags_ko.png"]}
 {"id":"928014.js","paths":["assets/images/platforms/img_account_sync_twitter_light_and_dark.svg","discord_app/src/main/res/raw/images_platforms_img_account_sync_twitter_light_and_dark.svg"]}
+{"id":"928658.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"92960.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"93055.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
 {"id":"931093.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
@@ -1868,12 +1877,6 @@
 {"id":"935548.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"935573.js","paths":["../discord_common/js/shared/shared-constants/ApplicationDirectorySearchResultType.tsx"]}
 {"id":"936388.js","paths":["discord_app/modules/rtc/SecureFramesActionCreators.tsx"]}
-{"id":"937276.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
-{"id":"937276.js","paths":["../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx"]}
-{"id":"937276.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
-{"id":"937276.js","paths":["../discord_common/js/shared/shared-constants/MessageReferenceTypes.tsx"]}
-{"id":"937276.js","paths":["../discord_common/js/shared/shared-constants/ProfileFrameLayerOrder.tsx"]}
-{"id":"937276.js","paths":["../discord_common/js/shared/shared-constants/SnowflakeSelectDefaultValueTypes.tsx"]}
 {"id":"93895.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"93895.js","paths":["../discord_common/js/shared/shared-constants/ClanGameplayActivity.tsx"]}
 {"id":"939075.js","paths":["../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx"]}
@@ -1931,8 +1934,6 @@
 {"id":"967055.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"967648.js","paths":["discord_app/modules/experiments/apex/ApexTypes.tsx"]}
 {"id":"967648.js","paths":["../discord_common/js/packages/apex/ApexTypes.tsx"]}
-{"id":"967657.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
-{"id":"967657.js","paths":["../discord_common/js/shared/shared-constants/QuestTaskJoinOperator.tsx"]}
 {"id":"969508.js","paths":["discord_app/actions/SelectedChannelActionCreators.tsx"]}
 {"id":"969508.js","paths":["../discord_common/js/shared/shared-constants/AutomodInteractionCallbackTypeEmbedKeys.tsx"]}
 {"id":"969935.js","paths":["../discord_common/js/shared/shared-constants/CollectiblesMarketingPlatform.tsx"]}
